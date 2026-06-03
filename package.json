@@ -1,0 +1,21 @@
+{
+  "name": "quickeats-demo",
+  "version": "1.0.0",
+  "description": "A static food-ordering prototype with restaurant discovery, filters, cart management, and checkout flow.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --check server.js && node --check scripts.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "food-delivery",
+    "restaurant-search",
+    "shopping-cart",
+    "static-site",
+    "javascript"
+  ],
+  "author": "Minh",
+  "license": "ISC",
+  "type": "commonjs"
+}
